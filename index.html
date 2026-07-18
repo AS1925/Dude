@@ -1,0 +1,45 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Journey with Dude</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen">
+    <div class="loading-card">
+      <div class="logo-glow">✦</div>
+      <h1>Journey with U</h1>
+      <p class="loading-subtitle">A cinematic birthday memory</p>
+      <div class="loading-bar"><span id="loadingBar"></span></div>
+      <p>Loading...</p>
+    </div>
+  </div>
+
+  <div class="transition-overlay" id="transitionOverlay"></div>
+  <div id="stars"></div>
+  <div class="particles-layer" id="particlesLayer"></div>
+  <div class="ambient-glow"></div>
+
+  <button id="musicBtn" class="music-btn" aria-label="Toggle music">🎵</button>
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio.mp3" type="audio/mpeg" />
+  </audio>
+
+  <section class="page-shell hero-page">
+    <div class="hero-content">
+      <p class="hero-kicker">Journey with U</p>
+      <h1>Happy <span>Birthday</span> DUDE</h1>
+      <p class="hero-description">A soft, cinematic journey through our sweetest memories.</p>
+      <a class="hero-button" href="welcome.html" data-transition>Start Journey</a>
+    </div>
+  </section>
+
+  <script src="./js/stories.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>

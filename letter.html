@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Letter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <div class="transition-overlay" id="transitionOverlay"></div>
+  <div id="stars"></div>
+  <div class="particles-layer" id="particlesLayer"></div>
+  <div id="fireworksLayer"></div>
+
+  <button id="musicBtn" class="music-btn" aria-label="Toggle music">🎵</button>
+  <audio id="bgMusic" loop preload="auto">
+    <source src="audio.mp3" type="audio/mpeg" />
+  </audio>
+
+  <section class="page-shell letter-page">
+    <div class="letter-card">
+      <p class="timeline-label">A Little Surprise</p>
+      <h1>Open Your Birthday Letter</h1>
+      <div class="candles"><span class="candle"></span><span class="candle"></span><span class="candle"></span></div>
+      <div class="envelope">
+        <div class="envelope-flap"></div>
+        <div class="envelope-body"></div>
+        <div class="click-hint">Click me</div>
+        <div class="letter-content">
+          <p class="letter-title">For My Favorite Person</p>
+          <p class="letter-text" id="letterText"></p>
+        </div>
+      </div>
+      <div style="text-align:center; color:var(--muted); margin-top:8px; font-size:0.95rem;">(Tap the envelope to open)</div>
+      <a class="story-back" href="ending.html" data-transition>Continue to Thank You</a>
+    </div>
+  </section>
+
+  <script src="./js/stories.js"></script>
+  <script src="./js/script.js"></script>
+</body>
+</html>
